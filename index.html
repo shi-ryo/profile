@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>自己紹介</title>
+</head>
+
+<body>
+  <h1>しーりょ</h1>
+
+  <p>出身地は、日本のどこかです。</p>
+
+  <h2>趣味</h2>
+  <ul>
+    <li>ガジェット</li>
+    <li>旅行</li>
+    <li>雑談</li>
+  </ul>
+
+  <h2>好きなそばランキング</h2>
+  <ol>
+    <li>かけそば</li>
+    <img src="img/kake_soba.jpg" width="200" />
+    <li>ざるそば</li>
+    <li>中華そば</li>
+  </ol>
+
+  <h2>おすすめのWebサイト</h2>
+  <a href="https://www.google.co.jp">なんでも調べられる魔法のサイト</a>
+
+  <h2>好きな運動ベスト3とその理由</h2>
+  <table border="1">
+    <tr>
+      <th>1位</th>
+      <td>散歩</td>
+      <td>落ち着く</td>
+    </tr>
+    <tr>
+      <th>2位</th>
+      <td>サイクリング</td>
+      <td>気持ちが良い</td>
+    </tr>
+    <tr>
+      <th>3位</th>
+      <td>ランニング</td>
+      <td>体力がつく</td>
+    </tr>
+  </table>
+
+  <h2>このページの感想を送る</h2>
+  <form method="get">
+    <dl>
+      <dt><label for="visitor-name">お名前</label></dt>
+      <dd><input type="text" id="visitor-name" name="visitor-name" required placeholder="ねこ太郎"></dd>
+      <dt>いちばんよかったところ</dt>
+      <dd>
+        <label><input type="radio" name="best" value="photo">写真</label>
+        <label><input type="radio" name="best" value="list">好きなもの</label>
+        <label><input type="radio" name="best" value="table">好きな運動</label>
+      </dd>
+      <dt><label for="comment">感想</label></dt>
+      <dd><textarea name="comment" id="comment" rows="4"></textarea></dd>
+    </dl>
+    <button type="submit">送信する</button>
+  </form>
+
+</body>
+</html>
